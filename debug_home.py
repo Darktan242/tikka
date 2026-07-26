@@ -1,4 +1,6 @@
 import os
+import utils.transport
+import utils.session
 path = r'c:/Users/Dell/Desktop/drips/tikka/client/src/pages/Home.tsx'
 content = open(path, 'r').read()
 print('Current file has', len(content), 'chars')
